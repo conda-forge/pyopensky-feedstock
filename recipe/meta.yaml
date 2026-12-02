@@ -1,6 +1,6 @@
 {% set name = "pyopensky" %}
 {% set version = "2.20" %}
-{% set python_min = "3.10" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
