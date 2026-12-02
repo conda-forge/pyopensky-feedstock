@@ -1,6 +1,6 @@
 {% set name = "pyopensky" %}
-{% set version = "2.19" %}
-{% set python_min = "3.10" %}
+{% set version = "2.20" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyopensky-{{ version }}.tar.gz
-  sha256: c2cbc712b095137bea6c215ad7e7c64a45df04139042605c0ea2a25af426be22
+  sha256: 575a19431b86a7dfa36e84899de1b6b51eb827e3b29e47ed4e27c852b2bc1072
 
 build:
   noarch: python
